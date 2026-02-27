@@ -1,0 +1,230 @@
+================================================================================
+                    TROPICALMS DISTRICTS QUICK REFERENCE
+================================================================================
+
+DISTRICT TYPES & YIELDS
+--------------------------------------------------------------------------------
+[R] Research Campus     | +Science      | Blue    | Writing
+[E] Commercial Hub      | +Gold         | Gold    | Currency
+[M] Encampment         | +Defense      | Red     | Bronze Working
+[H] Neighborhood       | +Housing      | Green   | Pottery
+[I] Industrial Zone    | +Production   | Purple  | Apprenticeship
+[C] Theater Square     | +Culture      | Orange  | Drama and Poetry
+[~] Harbor             | +Gold, +Food  | Cyan    | Celestial Navigation
+
+ADJACENCY BONUSES
+--------------------------------------------------------------------------------
+Research Campus:
+  ▲ Mountain: +1.0 science each
+  🌴 Jungle:   +0.5 science each
+  🏭 Industrial Zone: +0.5 science
+
+Commercial Hub:
+  🌊 Beach:    +1.0 gold each
+  🏘️  Neighborhood: +0.5 gold
+
+Encampment:
+  ▲ Mountain: +0.5 defense each
+  🌲 Forest:   +0.5 defense each
+
+Neighborhood:
+  🌊 Beach:    +1.0 housing each
+  🌲 Forest:   +0.5 housing each
+  💰 Commercial Hub: +1.0 housing
+
+Industrial Zone:
+  ▲ Mountain: +1.0 production each
+  🌲 Forest:   +0.5 production each
+  🔬 Research Campus: +0.5 production
+
+Theater Square:
+  🌊 Beach:    +1.0 culture each
+  ▲ Mountain: +0.5 culture each
+  🏘️  Neighborhood: +1.0 culture
+
+Harbor (Coastal Only):
+  🌊 Ocean:    +1.0 gold each
+
+BUILDING PROGRESSION
+--------------------------------------------------------------------------------
+Research Campus:
+  Tier 1: Library         → +2 Science  (Writing)
+  Tier 2: University      → +4 Science  (Education)
+  Tier 3: Research Lab    → +7 Science  (Scientific Theory)
+
+Commercial Hub:
+  Tier 1: Market          → +3 Gold     (Currency)
+  Tier 2: Bank            → +5 Gold     (Banking)
+  Tier 3: Stock Exchange  → +8 Gold     (Economics)
+
+Encampment:
+  Tier 1: Barracks        → +3 Defense  (Bronze Working)
+  Tier 2: Armory          → +5 Defense  (Military Engineering)
+  Tier 3: Military Academy→ +8 Defense  (Military Science)
+
+Neighborhood:
+  Tier 1: Granary         → +2 Housing  (Pottery)
+  Tier 2: Aqueduct        → +3 Housing  (Engineering)
+  Tier 3: Sewer System    → +5 Housing  (Sanitation)
+
+Industrial Zone:
+  Tier 1: Workshop        → +2 Production (Apprenticeship)
+  Tier 2: Factory         → +4 Production (Industrialization)
+  Tier 3: Power Plant     → +7 Production (Electricity)
+
+Theater Square:
+  Tier 1: Amphitheater    → +2 Culture  (Drama and Poetry)
+  Tier 2: Museum          → +4 Culture  (Humanism)
+  Tier 3: Broadcast Center→ +7 Culture  (Radio)
+
+Harbor:
+  Tier 1: Lighthouse      → +1 Gold, +2 Food (Celestial Navigation)
+  Tier 2: Shipyard        → +2 Gold, +2 Prod (Shipbuilding)
+  Tier 3: Seaport         → +5 Gold, +3 Food (Steam Power)
+
+PLACEMENT RULES
+--------------------------------------------------------------------------------
+✓ Must be in village territory
+✓ 1 district per 5 population (pop 5→1, pop 10→2, pop 25→5, etc.)
+✓ Cannot overlap with improvements
+✓ Cannot build on village center tile
+✓ Technology must be unlocked
+✓ Sufficient resources (production + gold)
+
+✗ Cannot build on ocean (except Harbor)
+✗ Harbor must be adjacent to ocean (coastal only)
+✗ Cannot build on tiles with existing districts
+
+COSTS & SCALING
+--------------------------------------------------------------------------------
+Base Costs:
+  Research Campus:   100 production, 50 gold
+  Commercial Hub:    90 production,  40 gold
+  Encampment:        80 production,  40 gold
+  Neighborhood:      70 production,  35 gold
+  Industrial Zone:   110 production, 55 gold
+  Theater Square:    95 production,  45 gold
+  Harbor:            85 production,  40 gold
+
+Cost Scaling: +15% per existing district of same type
+  1st district: 100% base cost
+  2nd district: 115% base cost
+  3rd district: 130% base cost
+  etc.
+
+STRATEGIC TIPS
+--------------------------------------------------------------------------------
+1. BUILD EARLY: Early districts get cheaper costs and provide yields sooner
+
+2. ADJACENCY PLANNING:
+   - Research Campus → near mountains/jungles
+   - Commercial Hub → coastal areas
+   - Industrial Zone → mountains/forests
+   - Harbor → coastal with ocean access
+
+3. DISTRICT SYNERGIES:
+   - Research + Industrial for science/production combo
+   - Commercial + Neighborhood for gold/housing
+   - Theater + Neighborhood for culture/housing
+
+4. POPULATION MANAGEMENT:
+   - Need 5 pop for 1st district
+   - Need 10 pop for 2nd district
+   - Build Neighborhoods early to increase population cap
+
+5. BUILDING ORDER:
+   - Unlock Tier 1 buildings first (cheaper, early boost)
+   - Upgrade to Tier 2 when tech available
+   - Save Tier 3 for late game (expensive but powerful)
+
+HOTKEY SUGGESTIONS
+--------------------------------------------------------------------------------
+4 - Build Research Campus
+5 - Build Commercial Hub
+6 - Build Encampment
+7 - Build Neighborhood
+8 - Build Industrial Zone
+9 - Build Theater Square
+0 - Build Harbor
+
+EXAMPLE YIELDS
+--------------------------------------------------------------------------------
+Research Campus (2 mountains, 1 jungle, Library):
+  Base:      +2 science
+  Mountains: +2 science (2 × 1.0)
+  Jungle:    +0.5 science
+  Library:   +2 science
+  TOTAL:     +6.5 science/turn
+
+Industrial Zone (1 mountain, 2 forests, Workshop):
+  Base:      +2 production
+  Mountain:  +1 production
+  Forests:   +1 production (2 × 0.5)
+  Workshop:  +2 production
+  TOTAL:     +6 production/turn
+
+Harbor (coastal, 3 ocean, Lighthouse, Shipyard):
+  Base:      +2 gold, +1 food
+  Ocean:     +3 gold (3 × 1.0)
+  Lighthouse:+1 gold, +2 food
+  Shipyard:  +2 gold, +2 production
+  TOTAL:     +8 gold, +3 food, +2 production/turn
+
+TYPICAL VILLAGE PROGRESSION
+--------------------------------------------------------------------------------
+Population 5-10:   1st district (Neighborhood or Research)
+Population 10-15:  2nd district (Economic or Industrial)
+Population 15-20:  3rd district (complement first two)
+Population 20+:    Specialized districts based on strategy
+
+Early Game (Turns 1-50):
+  → Neighborhood (housing for growth)
+  → Research Campus (science for techs)
+
+Mid Game (Turns 50-150):
+  → Industrial Zone (production for buildings/units)
+  → Commercial Hub (gold for purchasing)
+
+Late Game (Turns 150+):
+  → Theater Square (culture for victory)
+  → Encampment (military if needed)
+
+VICTORY STRATEGIES
+--------------------------------------------------------------------------------
+Science Victory:
+  → Multiple Research Campuses with Libraries+
+  → Support with Industrial Zones
+  → Maximize mountain/jungle adjacency
+
+Economic Victory:
+  → Multiple Commercial Hubs on coast
+  → Harbors for trade routes
+  → Banks and Stock Exchanges
+
+Cultural Victory:
+  → Theater Squares in all cities
+  → Museums and Broadcast Centers
+  → Support with Neighborhoods for population
+
+Domination:
+  → Encampments for defense
+  → Industrial Zones for production
+  → Military Academies for elite units
+
+================================================================================
+                              LEGEND
+================================================================================
+▲ Mountain    🌲 Forest    🌴 Jungle    🌊 Beach/Ocean
+🔬 Research   💰 Economic  ⚔️ Military   🏘️  Housing
+🏭 Industrial 🎭 Cultural  ⚓ Harbor
+
+Yields:
+  Science    - Research, technologies
+  Gold       - Purchasing, trade
+  Production - Building, units
+  Culture    - Policies, expansion
+  Housing    - Population cap
+  Defense    - City protection
+  Food       - Population growth
+
+================================================================================
